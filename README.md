@@ -1,4 +1,4 @@
-# Bluestock Mutual Fund Analytics Capstone
+# Nifty 100 Financial Intelligence Platform
 
 An end-to-end data analytics project covering the Indian mutual fund industry —
 from raw data ingestion and live NAV API integration, through data cleaning and
